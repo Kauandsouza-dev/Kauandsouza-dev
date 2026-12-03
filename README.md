@@ -1,6 +1,6 @@
 ### Olá, eu sou o Kauan Souza 👋
 
-Estudante de **Análise e Desenvolvimento de Sistemas (ADS)** na **Faculdade Senac DF** (`2026 – 2028`) e Jovem Aprendiz em Automação de Processos e Auditoria de Dados na **F&S Company**, focado em **Automação de Processos, Python, OCR e Agentes de IA**.
+Estudante de **Análise e Desenvolvimento de Sistemas (ADS)** na **Faculdade Senac DF** (`2026 – 2028`) e **Jovem Aprendiz Administrativo** na **F&S Company** (atuando no suporte a **TI, DP e RH** com iniciativas de automação e auditoria de dados), direcionando minha carreira para **Analista de IA e Automação** com foco em **Python, IA Aplicada (LLMs) e Agentes de IA**.
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
 ![Gemini API](https://img.shields.io/badge/Gemini%20API-4285F4?style=flat&logo=google&logoColor=white)
@@ -25,7 +25,7 @@ Estudante de **Análise e Desenvolvimento de Sistemas (ADS)** na **Faculdade Sen
 ---
 
 ### 🎯 Foco Técnico
-- **IA Aplicada & Agentes:** Gemini API (*Structured Output*, *Function / Tool Calling*, *Vision*), Agentes ReAct, Engenharia de Prompt e extração documental com OCR.
+- **IA Aplicada & Agentes:** LLMs (Gemini API — *Structured Output*, *Function / Tool Calling* e multimodalidade), Agentes de IA (padrão ReAct), Engenharia de Prompt e automação inteligente de fluxos.
 - **Automação & Dados:** Python (`PyMuPDF`, `Pandas`, `OpenPyXL`, `PyAutoGUI`, CLIs), PowerShell, auditoria documental (+350 dossiês conciliados em ambiente corporativo), APIs REST/JSON e SQL.
 - **Qualidade & Engenharia:** Validação de schemas com **Pydantic**, testes automatizados com **pytest** e integração contínua via **GitHub Actions**.
 
